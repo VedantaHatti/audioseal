@@ -120,3 +120,7 @@ venv.bak/
 # Temporary Test Files
 examples/test.wav
 examples/kaggle
+
+# Local watermark bench inputs/outputs
+*.wav
+!examples/**/*.wav
